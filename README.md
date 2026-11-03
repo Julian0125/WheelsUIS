@@ -338,6 +338,6 @@ Cada mensaje se guarda en la base de datos y se reenvía a todos los suscritos a
 | Nombre | GitHub |
 |---|---|
 | Julian | [@Julian0125](https://github.com/Julian0125) |
-| *Agrega aquí a los demás integrantes* | |
+| Alejandra | [@Aljrf06](https://github.com/Aljrf06). |
 
 Proyecto académico — **Universidad Industrial de Santander**, Bucaramanga, 2026.
