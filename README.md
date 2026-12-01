@@ -4,8 +4,6 @@ WheelsUIS es una aplicación móvil de transporte compartido desarrollada para l
 
 La plataforma permite organizar viajes, reservar cupos, gestionar vehículos y mantener comunicación entre conductores y pasajeros durante los desplazamientos.
 
-**[Ver aplicación](https://wheels-uis.vercel.app)**
-
 **Backend:** [https://wheelsuis.onrender.com](https://wheelsuis.onrender.com)
 
 ---
